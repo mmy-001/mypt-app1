@@ -1,0 +1,5 @@
+{
+  "name": " 明野图片去水印工具",
+  "description": "一个基于 Gemini AI 的高级图片去水印工具，支持多区域自主框选、实时预览和高质量结果生成，采用极简科技风格设计。",
+  "requestFramePermissions": []
+}
